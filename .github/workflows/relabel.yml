@@ -1,4 +1,4 @@
-herename: relabel-sub
+name: relabel-sub
 
 on:
   schedule:
